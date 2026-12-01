@@ -1,0 +1,19 @@
+{
+  "name": "CSAE 标准启动会 — ROAM",
+  "short_name": "CSAE Kickoff",
+  "description": "高度自动驾驶车辆运营异常事件处置规范团体标准启动会演示材料",
+  "start_url": "./csae-kickoff-2026.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "landscape",
+  "background_color": "#07101d",
+  "theme_color": "#17375e",
+  "icons": [
+    {
+      "src": "./assets/presentation/roam-touch-icon.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
