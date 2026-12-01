@@ -2334,6 +2334,7 @@
     .slide-body > * { min-height: 0; }
     .slide-page { position: absolute; left: 46px; bottom: 12px; z-index: 5; color: var(--blue); font-size: 15px; line-height: 1; font-weight: 500; }
     .slide:not(.cover):not(.thanks) .slide-page { bottom: 0; height: 38px; display: flex; align-items: center; color: #fff; }
+    .slide.cover .slide-page, .slide.thanks .slide-page { display: none; }
     .slide:not(.cover):not(.thanks)::after { z-index: 1; }
     .body-stack { height: 100%; min-height: 0; display: grid; grid-template-rows: auto 1fr; gap: 12px; }
     .body-stack.three { grid-template-rows: auto 1fr auto; }
