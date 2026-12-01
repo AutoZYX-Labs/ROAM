@@ -2433,7 +2433,7 @@
     .background-visuals { display: grid; grid-template-rows: auto minmax(0, 1fr) minmax(0, 1fr); gap: 10px; min-height: 0; }
     .visual-label { background: var(--red); color: #fff; padding: 7px 12px; border-radius: 6px; font-size: 14px; font-weight: 600; }
     .visual-figure { margin: 0; border: 1px solid var(--line); border-radius: 8px; overflow: hidden; background: #fff; display: grid; grid-template-rows: minmax(0, 1fr) auto; min-height: 0; }
-    .visual-figure img { width: 100%; height: 100%; min-height: 0; object-fit: cover; display: block; }
+    .visual-figure img { width: 100%; height: 100%; min-height: 0; object-fit: contain; display: block; background: #fff; }
     .visual-figure figcaption { padding: 5px 10px; font-size: 11px; color: var(--muted); border-top: 1px solid #edf2f7; }
     .background-content { display: grid; grid-template-rows: auto auto 1fr; gap: 10px; min-height: 0; }
     .layer-grid3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
@@ -2475,7 +2475,7 @@
     .basis-layout { display: grid; grid-template-columns: 55% 45%; gap: 14px; height: 100%; min-height: 0; }
     .basis-visuals { display: grid; grid-template-rows: minmax(0, 1.2fr) minmax(0, .8fr); gap: 10px; min-height: 0; }
     .basis-photo, .basis-draft { margin: 0; border: 1px solid var(--line); border-radius: 8px; overflow: hidden; background: #fff; display: grid; grid-template-rows: minmax(0, 1fr) auto; min-height: 0; }
-    .basis-photo img { width: 100%; height: 100%; min-height: 0; object-fit: cover; display: block; }
+    .basis-photo img { width: 100%; height: 100%; min-height: 0; object-fit: contain; display: block; background: #fff; }
     .basis-draft img { width: 100%; height: 100%; min-height: 0; object-fit: contain; display: block; background: #fff; }
     .basis-photo figcaption, .basis-draft figcaption { padding: 5px 10px; font-size: 11px; color: var(--muted); border-top: 1px solid #edf2f7; }
     .basis-cards { display: grid; grid-template-rows: 1fr 1fr 1fr; gap: 8px; min-height: 0; }
