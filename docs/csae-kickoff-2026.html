@@ -2332,6 +2332,9 @@
     .small { font-size: 17px; }
     .slide-body { align-content: stretch; }
     .slide-body > * { min-height: 0; }
+    .slide-page { position: absolute; left: 46px; bottom: 12px; z-index: 5; color: var(--blue); font-size: 15px; line-height: 1; font-weight: 500; }
+    .slide:not(.cover):not(.thanks) .slide-page { bottom: 0; height: 38px; display: flex; align-items: center; color: #fff; }
+    .slide:not(.cover):not(.thanks)::after { z-index: 1; }
     .body-stack { height: 100%; min-height: 0; display: grid; grid-template-rows: auto 1fr; gap: 12px; }
     .body-stack.three { grid-template-rows: auto 1fr auto; }
     .body-stack.equal { grid-template-rows: 1fr auto; }
@@ -2370,10 +2373,10 @@
     .scenario-stack { display: grid; grid-template-rows: auto 1fr; gap: 8px; min-height: 0; }
     .scenario-note { padding: 10px 12px; border: 1px solid var(--line); border-left: 4px solid var(--blue); border-radius: 6px; background: var(--blue-soft); font-size: 14px; line-height: 1.4; }
     .scenario-list { display: grid; gap: 8px; min-height: 0; }
-    .scenario-card { border: 1px solid var(--line); border-left: 4px solid var(--blue); border-radius: 6px; padding: 10px 12px; background: #fff; }
-    .scenario-card span { color: var(--red); font-size: 15px; font-weight: 600; }
-    .scenario-card strong { display: block; color: var(--blue); font-size: 20px; line-height: 1.2; margin-top: 2px; }
-    .scenario-card p { margin: 4px 0 0; font-size: 18px; line-height: 1.38; }
+    .scenario-card { border: 1px solid var(--line); border-left: 4px solid var(--blue); border-radius: 6px; padding: 8px 10px; background: #fff; }
+    .scenario-card span { color: var(--red); font-size: 14px; font-weight: 600; }
+    .scenario-card strong { display: block; color: var(--blue); font-size: 18px; line-height: 1.2; margin-top: 2px; }
+    .scenario-card p { margin: 4px 0 0; font-size: 16px; line-height: 1.35; }
     .six-grid { display: grid; grid-template-columns: repeat(3, 1fr); grid-template-rows: repeat(2, 1fr); gap: 10px; min-height: 0; }
     .six-card { border: 1px solid var(--line); border-radius: 8px; background: #fff; padding: 12px 14px; display: grid; grid-template-rows: auto auto 1fr; gap: 5px; }
     .six-card .num { color: var(--red); font-size: 15px; font-weight: 600; }
@@ -2411,8 +2414,8 @@
     .timeline-step span { color: var(--red); font-size: 15px; font-weight: 600; }
     .timeline-step strong { color: var(--blue); font-size: 23px; font-weight: 500; line-height: 1.2; }
     .timeline-step p { margin: 0; font-size: 18px; line-height: 1.42; }
-    .work-table { font-size: 16px; line-height: 1.28; }
-    .work-table th, .work-table td { padding: 4px 6px; }
+    .work-table { font-size: 18px; line-height: 1.3; }
+    .work-table th, .work-table td { padding: 10px 8px; }
     .action-table { font-size: 18px; line-height: 1.28; }
     .action-table th, .action-table td { padding: 5px 7px; }
     .note-slide { height: 100%; min-height: 0; border: 1px solid var(--line); border-radius: 8px; background: #fff; display: grid; place-items: center; text-align: center; }
@@ -2488,7 +2491,7 @@
     .stacked-tables { display: grid; grid-template-rows: 1.1fr .9fr; gap: 10px; height: 100%; min-height: 0; }
     .stacked-tables .table-wrap { min-height: 0; }
     .reg-stack { display: grid; grid-template-rows: auto auto 1fr auto; gap: 8px; height: 100%; min-height: 0; }
-    .structure-stack { display: grid; grid-template-rows: auto 1.15fr auto .85fr; gap: 8px; height: 100%; min-height: 0; }
+    .structure-stack { display: grid; grid-template-rows: auto 1.15fr auto .85fr; gap: 10px; height: 100%; min-height: 0; }
     .scenario-row3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
     .layer-row4 { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; }
     .layer-row4 .layer-item { padding: 10px; }
@@ -2530,6 +2533,12 @@
     .index-card p { margin: 0; font-size: 17px; line-height: 1.25; color: #111; }
     .index-card p b { color: var(--red); font-weight: 600; }
     .index-card:last-child { grid-column: 1 / -1; }
+    .index-table { font-size: 18px; line-height: 1.3; }
+    .index-table th, .index-table td { padding: 12px 8px; }
+    .index-page, .claim-page, .chapter-page { display: grid; grid-template-rows: auto auto 1fr; gap: 12px; height: 100%; min-height: 0; }
+    .index-page .table-wrap, .claim-page .table-wrap, .chapter-page .table-wrap { align-self: start; height: auto; }
+    .index-page .table-wrap .deck-table, .claim-page .table-wrap .deck-table, .chapter-page .table-wrap .deck-table { height: auto; }
+    .index-page .footnote, .claim-page .footnote, .chapter-page .footnote { align-self: end; }
     .wp-faithful { display: grid; grid-template-rows: auto 1fr; gap: 10px; height: 100%; min-height: 0; }
     .wp-cols { display: grid; grid-template-columns: 1.1fr .9fr; gap: 12px; min-height: 0; }
     .wp-col { display: grid; gap: 6px; align-content: stretch; min-height: 0; }
@@ -2540,7 +2549,7 @@
     .wp-card .chapters { color: var(--red); font-weight: 600; }
     .wp-card-grid { display: grid; grid-template-columns: 1fr 1fr; grid-template-rows: repeat(3, 1fr); gap: 6px; min-height: 0; }
     .chapter-list { display: grid; grid-template-columns: 1fr 1fr; grid-template-rows: repeat(7, 1fr); gap: 5px; min-height: 0; }
-    .chapter-item { border: 1px solid var(--line); border-radius: 5px; padding: 3px 6px; font-size: 18px; line-height: 1.25; background: #fff; display: grid; align-content: center; }
+    .chapter-item { border: 1px solid var(--line); border-radius: 5px; padding: 2px 5px; font-size: 16.5px; line-height: 1.2; background: #fff; display: flex; align-items: center; gap: 4px; }
     .chapter-item b { color: var(--blue); }
     .structure-table { font-size: 15.5px; line-height: 1.25; }
     .structure-table th, .structure-table td { padding: 4px 6px; }
@@ -2786,12 +2795,20 @@
   <p class="footnote">推广重点：让不同主体能按“同一套流程、同一套责任定义”处理运营异常事件。</p>
 </div>
 `, "说明标准发布后面向六类主体的推广方式。"),
-      contentSlide("stakeholder-index", "不同使用主体的章节索引", `
-<div class="index-stack">
+      contentSlide("stakeholder-index-1", "不同使用主体的章节索引（1/2）", `
+<div class="index-page">
   <p class="lead tight">不同的使用主体可通过章节索引快速定位重点参考内容。</p>
-  <div class="index-cards"><div class="index-card"><h4>Robotaxi 运营方/出行服务平台</h4><p><b>先读：</b>第1章、第5章、第6章、第9章　<b>重点：</b>第7章、第8章、第10章、第11章、第12章、附录A</p><p><b>关注：</b>运营模式识别、乘客沟通、ROC 协同、第一响应者交互、恢复和复盘闭环</p></div><div class="index-card"><h4>无人配送/低速物流运营方</h4><p><b>先读：</b>第1章、第5章、第6章、第9章　<b>重点：</b>第7章、第8章、第10章、第11章、附录A</p><p><b>关注：</b>无乘客场景、货物状态、公众交互、道路阻挡、现场联系人和平台协同</p></div><div class="index-card"><h4>公交接驳/园区接驳运营方</h4><p><b>先读：</b>第5章、第6章、第9章　<b>重点：</b>第7章、第8章、第10章、第11章、第12章</p><p><b>关注：</b>固定线路、站点/乘客转移、区域恢复、批量异常和服务连续性</p></div><div class="index-card"><h4>专用环境作业运营方/场景方</h4><p><b>先读：</b>第5章、第6章、第9章　<b>重点：</b>第7章、第8章、第10章、第12章、附录A</p><p><b>关注：</b>场地边界、作业中断、集成商职责、现场处置和复盘验证</p></div><div class="index-card"><h4>整车企业/ADS 技术提供方</h4><p><b>先读：</b>第3章、第6章、第7章、第8章　<b>重点：</b>第9章、第10章、第12章、附录A</p><p><b>关注：</b>系统降级、触发机理、数据记录、整改验证、版本回退和案例库维护</p></div><div class="index-card"><h4>远程运营中心/客服/调度团队</h4><p><b>先读：</b>第3.4、第3.5、第6章、第8章　<b>重点：</b>第10章、第11章、第12章</p><p><b>关注：</b>异常识别、远程协助边界、用户沟通、处置记录和升级链路</p></div><div class="index-card"><h4>车队所有方/资产管理方</h4><p><b>先读：</b>第5章、第9章、第10章　<b>重点：</b>第6章、第8章、第11章、第12章</p><p><b>关注：</b>车辆状态、维修拖移、保险/资产状态、恢复确认和责任矩阵</p></div><div class="index-card"><h4>第一响应者/现场救援单位</h4><p><b>先读：</b>第3.9、第6.3、第8章、第11章　<b>重点：</b>第10章、附录A</p><p><b>关注：</b>车辆识别、断电/拖移、现场权限、FRIP、数据支持和证据留存</p></div><div class="index-card"><h4>地方示范区、第三方运行监管平台或管理机构</h4><p><b>先读：</b>第1章、第6.3、第9章、第10章　<b>重点：</b>第11章、第12章</p><p><b>关注：</b>最小信息集、平台协同、信息通报、恢复结果和复盘整改状态</p></div><div class="index-card"><h4>测试、验证或评估机构</h4><p><b>先读：</b>第7章、第8章、第10章、第12章　<b>重点：</b>附录A、附录B</p><p><b>关注：</b>分类分级、处置层级、记录完整性、桌面推演、符合性评价和案例复用</p></div></div>
+  <div class="table-wrap"><table class="deck-table index-table"><colgroup><col style="width:18%"><col style="width:18%"><col style="width:30%"><col style="width:34%"></colgroup><thead><tr><th>使用主体或运营模式</th><th>首先阅读</th><th>事件处置时重点参考</th><th>重点关注</th></tr></thead><tbody><tr><td>Robotaxi 运营方/出行服务平台</td><td>第1章、第5章、第6章、第9章</td><td>第7章、第8章、第10章、第11章、第12章、附录A</td><td>运营模式识别、乘客沟通、ROC 协同、第一响应者交互、恢复和复盘闭环</td></tr><tr><td>无人配送/低速物流运营方</td><td>第1章、第5章、第6章、第9章</td><td>第7章、第8章、第10章、第11章、附录A</td><td>无乘客场景、货物状态、公众交互、道路阻挡、现场联系人和平台协同</td></tr><tr><td>公交接驳/园区接驳运营方</td><td>第5章、第6章、第9章</td><td>第7章、第8章、第10章、第11章、第12章</td><td>固定线路、站点/乘客转移、区域恢复、批量异常和服务连续性</td></tr><tr><td>专用环境作业运营方/场景方</td><td>第5章、第6章、第9章</td><td>第7章、第8章、第10章、第12章、附录A</td><td>场地边界、作业中断、集成商职责、现场处置和复盘验证</td></tr><tr><td>整车企业/ADS 技术提供方</td><td>第3章、第6章、第7章、第8章</td><td>第9章、第10章、第12章、附录A</td><td>系统降级、触发机理、数据记录、整改验证、版本回退和案例库维护</td></tr></tbody></table></div>
+  <p class="footnote">按使用主体查阅；事件处置时以标准正文条款为准。</p>
 </div>
-`, "按使用主体给出首先阅读、事件处置重点参考和重点关注章节。"),
+`, "按使用主体给出首先阅读、事件处置重点参考和重点关注章节，第一页。"),
+      contentSlide("stakeholder-index-2", "不同使用主体的章节索引（2/2）", `
+<div class="index-page">
+  <p class="lead tight">不同的使用主体可通过章节索引快速定位重点参考内容。</p>
+  <div class="table-wrap"><table class="deck-table index-table"><colgroup><col style="width:18%"><col style="width:18%"><col style="width:30%"><col style="width:34%"></colgroup><thead><tr><th>使用主体或运营模式</th><th>首先阅读</th><th>事件处置时重点参考</th><th>重点关注</th></tr></thead><tbody><tr><td>远程运营中心/客服/调度团队</td><td>第3.4、第3.5、第6章、第8章</td><td>第10章、第11章、第12章</td><td>异常识别、远程协助边界、用户沟通、处置记录和升级链路</td></tr><tr><td>车队所有方/资产管理方</td><td>第5章、第9章、第10章</td><td>第6章、第8章、第11章、第12章</td><td>车辆状态、维修拖移、保险/资产状态、恢复确认和责任矩阵</td></tr><tr><td>第一响应者/现场救援单位</td><td>第3.9、第6.3、第8章、第11章</td><td>第10章、附录A</td><td>车辆识别、断电/拖移、现场权限、FRIP、数据支持和证据留存</td></tr><tr><td>地方示范区、第三方运行监管平台或管理机构</td><td>第1章、第6.3、第9章、第10章</td><td>第11章、第12章</td><td>最小信息集、平台协同、信息通报、恢复结果和复盘整改状态</td></tr><tr><td>测试、验证或评估机构</td><td>第7章、第8章、第10章、第12章</td><td>附录A、附录B</td><td>分类分级、处置层级、记录完整性、桌面推演、符合性评价和案例复用</td></tr></tbody></table></div>
+  <p class="footnote">按使用主体查阅；事件处置时以标准正文条款为准。</p>
+</div>
+`, "按使用主体给出首先阅读、事件处置重点参考和重点关注章节，第二页。"),
       agendaSlide("agenda-roadmap", 3, '目录', "进入后续推进计划。"),
       contentSlide("roam", "前期研究成果：ROAM 开源框架", `
 <div class="roam-faithful">
@@ -2827,15 +2844,20 @@
   </div>
 </div>
 `, "说明草案、参与单位和第一次起草组会议三项基础。"),
-      contentSlide("work-packages", "六个工作包与起草分工", `
-<div class="wp-faithful">
+      contentSlide("work-packages", "六个工作包与认领分工", `
+<div class="claim-page">
   <p class="lead tight">6 个工作包，1 名主笔 + 2—3 名联合起草；每人最多主笔 1 个包。</p>
-  <div class="wp-cols">
-    <div class="wp-col"><h3>六个工作包</h3><div class="wp-card-grid"><div class="wp-card"><strong>WP1 范围、术语与总体框架</strong><p class="chapters">第 1—4、6 章</p><p>术语统一、范围边界、引用文件、流程图</p></div><div class="wp-card"><strong>WP2 运营模式与异常分类</strong><p class="chapters">第 5、7 章</p><p>4 类/10 种映射、S×U 规则、记录分级</p></div><div class="wp-card"><strong>WP3 决策与责任</strong><p class="chapters">第 8、9 章</p><p>远程协助边界、升级/降级、最小 RACI、SLA</p></div><div class="wp-card"><strong>WP4 KPI 与评价</strong><p class="chapters">第 10 章</p><p>必测/推荐/观察、通过规则、数据字典</p></div><div class="wp-card"><strong>WP5 FRIP</strong><p class="chapters">第 11 章</p><p>一页式救援卡、最小信息集、演练要求</p></div><div class="wp-card"><strong>WP6 验证与案例库</strong><p class="chapters">第 12 章、附录 A/B</p><p>分级通过准则、1＋3 验证包、案例模板</p></div></div></div>
-    <div class="wp-col"><h3>标准章节结构</h3><div class="chapter-list"><div class="chapter-item"><b>第1章</b> 范围</div><div class="chapter-item"><b>第2章</b> 规范性引用文件</div><div class="chapter-item"><b>第3章</b> 术语和定义</div><div class="chapter-item"><b>第4章</b> 缩略语</div><div class="chapter-item"><b>第5章</b> 运营模式分类</div><div class="chapter-item"><b>第6章</b> 处置总体框架</div><div class="chapter-item"><b>第7章</b> 异常事件分类</div><div class="chapter-item"><b>第8章</b> 异常事件处置决策参考架构</div><div class="chapter-item"><b>第9章</b> 异常事件处置责任矩阵</div><div class="chapter-item"><b>第10章</b> 异常事件处置评价</div><div class="chapter-item"><b>第11章</b> 第一响应者交互计划要求</div><div class="chapter-item"><b>第12章</b> 验证方法</div><div class="chapter-item"><b>附录A</b> 典型异常事件案例库</div><div class="chapter-item"><b>附录B</b> 利益相关方使用索引</div></div></div>
-  </div>
+  <div class="table-wrap"><table class="deck-table work-table"><colgroup><col style="width:25%"><col style="width:18%"><col style="width:42%"><col style="width:15%"></colgroup><thead><tr><th>工作包</th><th>覆盖章节</th><th>主要优化任务</th><th>牵头+联合牵头</th></tr></thead><tbody><tr><td>WP1 范围、术语与总体框架</td><td>第 1—4、6 章</td><td>术语统一、范围边界、引用文件、流程图</td><td></td></tr><tr><td>WP2 运营模式与异常分类</td><td>第 5、7 章</td><td>4 类/10 种映射、S×U 规则、记录分级</td><td></td></tr><tr><td>WP3 决策与责任</td><td>第 8、9 章</td><td>远程协助边界、升级/降级、最小 RACI、SLA</td><td></td></tr><tr><td>WP4 KPI 与评价</td><td>第 10 章</td><td>必测/推荐/观察、通过规则、数据字典</td><td></td></tr><tr><td>WP5 FRIP</td><td>第 11 章</td><td>一页式救援卡、最小信息集、演练要求</td><td></td></tr><tr><td>WP6 验证与案例库</td><td>第 12 章、附录 A/B</td><td>分级通过准则、1＋3 验证包、案例模板</td><td></td></tr></tbody></table></div>
+  <p class="footnote">现场填写“牵头+联合牵头”；会后由牵头单位汇总确认。</p>
 </div>
-`, "按六个工作包组织起草，认领单位现场填写。"),
+`, "六个工作包认领表，牵头与联合牵头现场填写。"),
+      contentSlide("chapter-structure", "标准章节结构", `
+<div class="chapter-page">
+  <p class="lead tight">标准章节结构：12 章正文＋2 个附录。</p>
+  <div class="table-wrap"><table class="deck-table work-table"><colgroup><col style="width:14%"><col style="width:30%"><col style="width:14%"><col style="width:42%"></colgroup><thead><tr><th>章节</th><th>内容</th><th>章节</th><th>内容</th></tr></thead><tbody><tr><td>第1章</td><td>范围</td><td>第8章</td><td>异常事件处置决策参考架构</td></tr><tr><td>第2章</td><td>规范性引用文件</td><td>第9章</td><td>异常事件处置责任矩阵</td></tr><tr><td>第3章</td><td>术语和定义</td><td>第10章</td><td>异常事件处置评价</td></tr><tr><td>第4章</td><td>缩略语</td><td>第11章</td><td>第一响应者交互计划要求</td></tr><tr><td>第5章</td><td>运营模式分类</td><td>第12章</td><td>验证方法</td></tr><tr><td>第6章</td><td>处置总体框架</td><td>附录A</td><td>典型异常事件案例库</td></tr><tr><td>第7章</td><td>异常事件分类</td><td>附录B</td><td>利益相关方使用索引</td></tr></tbody></table></div>
+  <p class="footnote">章节顺序以最终送审稿为准。</p>
+</div>
+`, "12 章正文和 2 个附录的章节结构。"),
       contentSlide("timeline", "后续推进时间表", `
 <div class="body-stack equal">
   <div class="timeline4">
@@ -2959,7 +2981,7 @@
     document.addEventListener('keydown', handleKey)
 
     function renderDeck() {
-      stage.innerHTML = slides.map((slide, i) => `<article class="slide ${slide.type} ${i === current ? 'is-active' : ''}" data-key="${slide.key}" aria-hidden="${i === current ? 'false' : 'true'}">${slide.html}</article>`).join('')
+      stage.innerHTML = slides.map((slide, i) => `<article class="slide ${slide.type} ${i === current ? 'is-active' : ''}" data-key="${slide.key}" aria-hidden="${i === current ? 'false' : 'true'}">${slide.html}<span class="slide-page">${i + 1} / ${slides.length}</span></article>`).join('')
       applyEdits()
       renderAddons()
     }
