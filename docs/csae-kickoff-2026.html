@@ -2328,28 +2328,30 @@
     }
 
     /* Kickoff deck additions */
+    .kicker { font-size: 16px; }
+    .small { font-size: 17px; }
     .slide-body { align-content: stretch; }
     .slide-body > * { min-height: 0; }
     .body-stack { height: 100%; min-height: 0; display: grid; grid-template-rows: auto 1fr; gap: 12px; }
     .body-stack.three { grid-template-rows: auto 1fr auto; }
     .body-stack.equal { grid-template-rows: 1fr auto; }
-    .lead.tight { font-size: 20px; line-height: 1.5; }
-    .deck-table { width: 100%; border-collapse: collapse; border: 1px solid var(--line); background: #fff; font-size: 15px; line-height: 1.35; table-layout: fixed; }
+    .lead.tight { font-size: 24px; line-height: 1.5; }
+    .deck-table { width: 100%; border-collapse: collapse; border: 1px solid var(--line); background: #fff; font-size: 18px; line-height: 1.35; table-layout: fixed; }
     .deck-table th, .deck-table td { border: 1px solid #d9e1ea; padding: 8px 10px; text-align: left; vertical-align: top; }
     .deck-table th { background: var(--blue-soft); color: var(--blue); font-weight: 600; }
     .deck-table tr:nth-child(even) td { background: #fbfdff; }
     .deck-table .red { color: var(--red); }
-    .compact-table { font-size: 14.5px; line-height: 1.3; }
-    .compact-table th, .compact-table td { padding: 5px 8px; }
-    .dense-table { font-size: 14px; line-height: 1.28; }
+    .compact-table { font-size: 18px; line-height: 1.3; }
+    .compact-table th, .compact-table td { padding: 4px 7px; }
+    .dense-table { font-size: 16px; line-height: 1.28; }
     .dense-table th, .dense-table td { padding: 5px 6px; }
     .table-wrap { height: 100%; min-height: 0; border: 1px solid var(--line); border-radius: 8px; overflow: hidden; background: #fff; }
     .table-wrap .deck-table { height: 100%; border: 0; }
     .two-table { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; height: 100%; min-height: 0; align-items: start; }
     .bg-top { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
     .bg-card { border: 1px solid var(--line); border-left: 4px solid var(--blue); border-radius: 6px; padding: 12px; background: #fff; }
-    .bg-card strong { color: var(--blue); font-size: 18px; font-weight: 500; }
-    .bg-card p { margin: 6px 0 0; font-size: 14.5px; line-height: 1.4; }
+    .bg-card strong { color: var(--blue); font-size: 20px; font-weight: 500; }
+    .bg-card p { margin: 6px 0 0; font-size: 17px; line-height: 1.4; }
     .bg-bottom { display: grid; grid-template-columns: 130px 1fr; gap: 12px; margin-top: 12px; }
     .bg-label { background: var(--red); color: #fff; display: grid; place-items: center; border-radius: 6px; font-size: 16px; font-weight: 600; text-align: center; padding: 10px; }
     .bg-necessity { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
@@ -2363,34 +2365,34 @@
     .layer-item strong { display: block; color: var(--blue); font-size: 15px; line-height: 1.2; }
     .layer-item.red strong { color: var(--red); }
     .layer-item p { margin: 4px 0 0; font-size: 12.5px; line-height: 1.38; }
-    .note-line { margin: 0; padding: 9px 12px; border-left: 4px solid var(--blue); background: var(--blue-soft); font-size: 14px; line-height: 1.4; }
+    .note-line { margin: 0; padding: 9px 12px; border-left: 4px solid var(--blue); background: var(--blue-soft); font-size: 16px; line-height: 1.4; }
     .structure-grid { display: grid; grid-template-columns: 1.15fr .85fr; gap: 14px; height: 100%; min-height: 0; }
     .scenario-stack { display: grid; grid-template-rows: auto 1fr; gap: 8px; min-height: 0; }
     .scenario-note { padding: 10px 12px; border: 1px solid var(--line); border-left: 4px solid var(--blue); border-radius: 6px; background: var(--blue-soft); font-size: 14px; line-height: 1.4; }
     .scenario-list { display: grid; gap: 8px; min-height: 0; }
     .scenario-card { border: 1px solid var(--line); border-left: 4px solid var(--blue); border-radius: 6px; padding: 10px 12px; background: #fff; }
-    .scenario-card span { color: var(--red); font-size: 14px; font-weight: 600; }
-    .scenario-card strong { display: block; color: var(--blue); font-size: 18px; line-height: 1.2; margin-top: 2px; }
-    .scenario-card p { margin: 4px 0 0; font-size: 15px; line-height: 1.38; }
+    .scenario-card span { color: var(--red); font-size: 15px; font-weight: 600; }
+    .scenario-card strong { display: block; color: var(--blue); font-size: 20px; line-height: 1.2; margin-top: 2px; }
+    .scenario-card p { margin: 4px 0 0; font-size: 18px; line-height: 1.38; }
     .six-grid { display: grid; grid-template-columns: repeat(3, 1fr); grid-template-rows: repeat(2, 1fr); gap: 10px; min-height: 0; }
     .six-card { border: 1px solid var(--line); border-radius: 8px; background: #fff; padding: 12px 14px; display: grid; grid-template-rows: auto auto 1fr; gap: 5px; }
-    .six-card .num { color: var(--red); font-size: 14px; font-weight: 600; }
-    .six-card strong { color: var(--blue); font-size: 20px; font-weight: 500; line-height: 1.2; }
-    .six-card p { margin: 0; font-size: 15px; line-height: 1.38; }
+    .six-card .num { color: var(--red); font-size: 15px; font-weight: 600; }
+    .six-card strong { color: var(--blue); font-size: 22px; font-weight: 500; line-height: 1.2; }
+    .six-card p { margin: 0; font-size: 18px; line-height: 1.38; }
     .value-strip { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
-    .value-strip div { border-left: 3px solid var(--blue); padding: 8px 12px; background: var(--blue-soft); font-size: 14px; line-height: 1.4; }
+    .value-strip div { border-left: 3px solid var(--blue); padding: 8px 12px; background: var(--blue-soft); font-size: 16px; line-height: 1.4; }
     .value-strip strong { color: var(--blue); }
     .mode-grid4 { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; height: 100%; min-height: 0; }
     .mode-card { border: 1px solid var(--line); border-radius: 8px; background: #fff; padding: 16px; display: grid; grid-template-rows: auto auto 1fr; gap: 8px; }
     .mode-card .num { color: var(--red); font-size: 14px; font-weight: 600; }
     .mode-card strong { color: var(--blue); font-size: 23px; font-weight: 500; line-height: 1.2; }
     .mode-card p { margin: 0; font-size: 13px; line-height: 1.45; }
-    .mode-foot { margin: 8px 0 0; color: var(--muted); font-size: 14px; }
+    .mode-foot { margin: 8px 0 0; color: var(--muted); font-size: 16px; }
     .flow-stack { display: grid; grid-template-rows: 1fr auto; gap: 10px; height: 100%; min-height: 0; }
     .flow-stack .flowchart-board { min-height: 0; }
     .flow-stack .deck-table { font-size: 12px; }
     .promo-wrap { display: grid; grid-template-rows: 1fr auto; gap: 10px; height: 100%; min-height: 0; }
-    .footnote { margin: 0; color: var(--muted); font-size: 14px; line-height: 1.4; }
+    .footnote { margin: 0; color: var(--muted); font-size: 17px; line-height: 1.4; }
     .roam-grid { display: grid; grid-template-columns: .9fr 1.1fr; gap: 16px; height: 100%; min-height: 0; }
     .roam-hero { border: 1px solid var(--line); border-radius: 8px; background: var(--blue); color: #fff; padding: 24px; display: grid; align-content: center; gap: 12px; }
     .roam-hero strong { font-size: 46px; font-weight: 500; letter-spacing: .04em; line-height: 1; }
@@ -2406,16 +2408,16 @@
     .timeline4 { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; height: 100%; min-height: 0; }
     .timeline-step { border: 1px solid var(--line); border-top: 4px solid var(--blue); border-radius: 8px; padding: 14px; background: #fff; display: grid; grid-template-rows: auto auto 1fr; gap: 8px; }
     .timeline-step.red { border-top-color: var(--red); }
-    .timeline-step span { color: var(--red); font-size: 14px; font-weight: 600; }
-    .timeline-step strong { color: var(--blue); font-size: 21px; font-weight: 500; line-height: 1.2; }
-    .timeline-step p { margin: 0; font-size: 15px; line-height: 1.42; }
-    .work-table { font-size: 14px; line-height: 1.28; }
+    .timeline-step span { color: var(--red); font-size: 15px; font-weight: 600; }
+    .timeline-step strong { color: var(--blue); font-size: 23px; font-weight: 500; line-height: 1.2; }
+    .timeline-step p { margin: 0; font-size: 18px; line-height: 1.42; }
+    .work-table { font-size: 16px; line-height: 1.28; }
     .work-table th, .work-table td { padding: 4px 6px; }
-    .action-table { font-size: 14px; line-height: 1.28; }
+    .action-table { font-size: 18px; line-height: 1.28; }
     .action-table th, .action-table td { padding: 5px 7px; }
     .note-slide { height: 100%; min-height: 0; border: 1px solid var(--line); border-radius: 8px; background: #fff; display: grid; place-items: center; text-align: center; }
-    .note-slide strong { color: var(--blue); font-size: 42px; font-weight: 400; }
-    .note-slide p { margin: 18px 0 0; color: var(--muted); font-size: 22px; line-height: 1.4; }
+    .note-slide strong { color: var(--blue); font-size: 48px; font-weight: 400; }
+    .note-slide p { margin: 18px 0 0; color: var(--muted); font-size: 24px; line-height: 1.4; }
 
     /* Restored PPT imagery and richer layouts */
     .slide.content .slide-inner::before,
@@ -2440,19 +2442,19 @@
     .layer-grid3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
     .layer-grid3 .bg-card { padding: 10px; }
     .layer-grid3 .bg-card strong { font-size: 18px; }
-    .layer-grid3 .bg-card p { font-size: 15px; }
+    .layer-grid3 .bg-card p { font-size: 18px; }
     .necessity-grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
     .necessity-card { border: 1px solid var(--line); border-top: 3px solid var(--red); border-radius: 6px; padding: 10px 12px; background: #fff; }
-    .necessity-card strong { color: var(--red); font-size: 16px; }
-    .necessity-card p { margin: 5px 0 0; font-size: 14.5px; line-height: 1.38; }
+    .necessity-card strong { color: var(--red); font-size: 18px; }
+    .necessity-card p { margin: 5px 0 0; font-size: 18px; line-height: 1.38; }
     .scenario-head { display: flex; align-items: center; gap: 6px; }
     .check-icon { width: 18px; height: 18px; object-fit: contain; }
     .mode-layout { display: grid; grid-template-columns: 46% 54%; grid-template-rows: 1fr; align-items: stretch; gap: 16px; height: 100%; min-height: 0; }
     .mode-cards-left { display: grid; grid-template-rows: 1fr auto; gap: 8px; min-height: 0; }
     .mode-grid2 { display: grid; grid-template-columns: 1fr 1fr; grid-template-rows: 1fr 1fr; gap: 10px; min-height: 0; }
     .mode-grid2 .mode-card { padding: 12px; }
-    .mode-grid2 .mode-card strong { font-size: 24px; }
-    .mode-grid2 .mode-card p { font-size: 15px; }
+    .mode-grid2 .mode-card strong { font-size: 26px; }
+    .mode-grid2 .mode-card p { font-size: 18px; }
     .mode-visual { margin: 0; height: 100%; align-self: stretch; border: 1px solid var(--line); border-radius: 8px; overflow: hidden; background: #fff; display: grid; grid-template-columns: 1fr; grid-template-rows: minmax(0, 1fr) auto; min-height: 0; }
     .mode-visual img { width: 100%; height: 100%; min-height: 0; object-fit: contain; display: block; background: #fff; }
     .mode-visual figcaption { padding: 5px 10px; font-size: 11px; color: var(--muted); border-top: 1px solid #edf2f7; }
@@ -2460,7 +2462,7 @@
     .flow-left { display: grid; grid-template-rows: auto 1fr auto; gap: 10px; min-height: 0; }
     .flow-detail { margin: 0; border: 1px solid var(--line); border-radius: 8px; overflow: hidden; background: #fff; display: grid; grid-template-rows: minmax(0, 1fr) auto; min-height: 0; }
     .flow-detail img { width: 100%; height: 100%; min-height: 0; object-fit: contain; display: block; background: #fff; }
-    .flow-detail figcaption { padding: 5px 10px; font-size: 14px; color: var(--muted); border-top: 1px solid #edf2f7; }
+    .flow-detail figcaption { padding: 5px 10px; font-size: 15px; color: var(--muted); border-top: 1px solid #edf2f7; }
     .roam-layout { display: grid; grid-template-rows: auto 1fr auto; gap: 12px; height: 100%; min-height: 0; }
     .roam-hero-strip { display: grid; grid-template-columns: 140px 1fr; gap: 16px; align-items: center; border-left: 5px solid var(--blue); background: var(--blue-soft); padding: 12px 16px; border-radius: 6px; }
     .roam-hero-strip > strong { color: var(--blue); font-size: 38px; font-weight: 500; letter-spacing: .04em; }
@@ -2478,11 +2480,11 @@
     .basis-photo, .basis-draft { margin: 0; border: 1px solid var(--line); border-radius: 8px; overflow: hidden; background: #fff; display: grid; grid-template-rows: minmax(0, 1fr) auto; min-height: 0; }
     .basis-photo img { width: 100%; height: 100%; min-height: 0; object-fit: contain; display: block; background: #fff; }
     .basis-draft img { width: 100%; height: 100%; min-height: 0; object-fit: contain; display: block; background: #fff; }
-    .basis-photo figcaption, .basis-draft figcaption { padding: 5px 10px; font-size: 14px; color: var(--muted); border-top: 1px solid #edf2f7; }
+    .basis-photo figcaption, .basis-draft figcaption { padding: 5px 10px; font-size: 15px; color: var(--muted); border-top: 1px solid #edf2f7; }
     .basis-cards { display: grid; grid-template-rows: 1fr 1fr 1fr; gap: 8px; min-height: 0; }
     .basis-cards .proof-card { min-height: 0; padding: 10px 12px; }
-    .basis-cards .proof-card strong { font-size: 20px; }
-    .basis-cards .proof-card p { font-size: 15px; }
+    .basis-cards .proof-card strong { font-size: 22px; }
+    .basis-cards .proof-card p { font-size: 17px; }
     .stacked-tables { display: grid; grid-template-rows: 1.1fr .9fr; gap: 10px; height: 100%; min-height: 0; }
     .stacked-tables .table-wrap { min-height: 0; }
     .reg-stack { display: grid; grid-template-rows: auto auto 1fr auto; gap: 8px; height: 100%; min-height: 0; }
@@ -2490,54 +2492,58 @@
     .scenario-row3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
     .layer-row4 { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; }
     .layer-row4 .layer-item { padding: 10px; }
-    .layer-row4 .layer-item strong { font-size: 16px; }
-    .layer-row4 .layer-item p { font-size: 14.5px; }
+    .layer-row4 .layer-item strong { font-size: 18px; }
+    .layer-row4 .layer-item p { font-size: 18px; }
     .flow-mini { height: 230px; min-height: 0; }
     .flow-mini svg { width: 100%; height: 100%; display: block; }
     .flow-mini .fm-box { fill: #fff; stroke: #111; stroke-width: 1.2; }
-    .flow-mini .fm-text { fill: #111; font-family: var(--sans); font-size: 13.5px; }
-    .flow-mini .fm-small { fill: #5f6b7a; font-family: var(--sans); font-size: 12.5px; }
+    .flow-mini .fm-text { fill: #111; font-family: var(--sans); font-size: 17px; }
+    .flow-mini .fm-small { fill: #5f6b7a; font-family: var(--sans); font-size: 16px; }
     .flow-mini .fm-arrow { stroke: #111; stroke-width: 1.3; fill: none; }
     .roam-faithful { display: grid; grid-template-rows: auto 1fr; gap: 10px; height: 100%; min-height: 0; }
     .roam-banner { border-left: 5px solid var(--blue); background: var(--blue-soft); padding: 12px 16px; border-radius: 6px; }
-    .roam-banner-title { color: var(--blue); font-size: 22px; font-weight: 500; line-height: 1.25; }
-    .roam-banner-sub { margin-top: 5px; font-size: 15px; color: #111; line-height: 1.4; }
-    .roam-banner-tags { margin-top: 7px; color: var(--red); font-size: 15px; font-weight: 600; }
+    .roam-banner-title { color: var(--blue); font-size: 24px; font-weight: 500; line-height: 1.25; }
+    .roam-banner-sub { margin-top: 5px; font-size: 18px; color: #111; line-height: 1.4; }
+    .roam-banner-tags { margin-top: 7px; color: var(--red); font-size: 18px; font-weight: 600; }
     .roam-image { margin: 0; border: 1px solid var(--line); border-radius: 8px; overflow: hidden; background: #fff; display: grid; grid-template-rows: minmax(0, 1fr) auto; min-height: 0; }
     .roam-image img { width: 100%; height: 100%; min-height: 0; object-fit: contain; display: block; background: #fff; }
-    .roam-image figcaption { padding: 5px 10px; font-size: 14px; color: var(--muted); border-top: 1px solid #edf2f7; }
+    .roam-image figcaption { padding: 5px 10px; font-size: 15px; color: var(--muted); border-top: 1px solid #edf2f7; }
     .basis-faithful { display: grid; grid-template-columns: 42% 58%; gap: 12px; height: 100%; min-height: 0; }
     .basis-left { display: grid; grid-template-rows: auto 1fr; gap: 8px; min-height: 0; }
     .basis-two { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
     .basis-two .proof-card { padding: 10px 12px; }
-    .basis-two .proof-card strong { font-size: 19px; }
-    .basis-two .proof-card p { font-size: 14px; }
+    .basis-two .proof-card strong { font-size: 21px; }
+    .basis-two .proof-card p { font-size: 18px; }
     .basis-right { display: grid; grid-template-rows: minmax(0, 1fr) auto; gap: 8px; min-height: 0; }
     .basis-right .proof-card { padding: 10px 12px; }
-    .basis-right .proof-card strong { font-size: 19px; }
-    .basis-right .proof-card p { font-size: 14px; }
+    .basis-right .proof-card strong { font-size: 21px; }
+    .basis-right .proof-card p { font-size: 18px; }
     .wp-stack { display: grid; grid-template-rows: 1fr auto 1fr; gap: 4px; height: 100%; min-height: 0; }
     .wp-stack .table-wrap { min-height: 0; }
     .wp-arrow { text-align: center; color: var(--red); font-size: 12px; font-weight: 600; letter-spacing: .02em; }
     .six-grid .six-card, .scenario-row3 .scenario-card, .layer-row4 .layer-item, .mode-grid2 .mode-card, .timeline4 .timeline-step { height: 100%; }
     .basis-two .proof-card, .basis-right .proof-card { height: 100%; }
     .index-stack { display: grid; grid-template-rows: auto 1fr; gap: 10px; height: 100%; min-height: 0; }
-    .index-cards { display: grid; grid-template-columns: 1fr 1fr; grid-template-rows: repeat(5, 1fr); gap: 8px; min-height: 0; }
-    .index-card { border: 1px solid var(--line); border-radius: 8px; padding: 7px 10px; background: #fff; display: grid; align-content: start; gap: 3px; min-height: 0; }
-    .index-card h4 { margin: 0; color: var(--blue); font-size: 16px; font-weight: 600; line-height: 1.2; }
-    .index-card p { margin: 0; font-size: 14px; line-height: 1.3; color: #111; }
+    .index-cards { display: grid; grid-template-columns: repeat(3, 1fr); grid-template-rows: repeat(4, 1fr); gap: 6px; min-height: 0; }
+    .index-card { border: 1px solid var(--line); border-radius: 8px; padding: 3px 7px; background: #fff; display: grid; align-content: start; gap: 2px; min-height: 0; }
+    .index-card h4 { margin: 0; color: var(--blue); font-size: 18px; font-weight: 600; line-height: 1.2; }
+    .index-card p { margin: 0; font-size: 17px; line-height: 1.25; color: #111; }
     .index-card p b { color: var(--red); font-weight: 600; }
+    .index-card:last-child { grid-column: 1 / -1; }
     .wp-faithful { display: grid; grid-template-rows: auto 1fr; gap: 10px; height: 100%; min-height: 0; }
     .wp-cols { display: grid; grid-template-columns: 1.1fr .9fr; gap: 12px; min-height: 0; }
     .wp-col { display: grid; gap: 6px; align-content: stretch; min-height: 0; }
     .wp-col h3 { margin: 0 0 2px; color: var(--blue); font-size: 17px; font-weight: 600; }
     .wp-card { border: 1px solid var(--line); border-left: 4px solid var(--blue); border-radius: 6px; padding: 6px 9px; background: #fff; display: grid; align-content: center; gap: 2px; }
-    .wp-card strong { color: var(--blue); font-size: 16px; font-weight: 600; line-height: 1.2; }
-    .wp-card p { margin: 0; font-size: 14px; line-height: 1.28; }
+    .wp-card strong { color: var(--blue); font-size: 18px; font-weight: 600; line-height: 1.2; }
+    .wp-card p { margin: 0; font-size: 18px; line-height: 1.28; }
     .wp-card .chapters { color: var(--red); font-weight: 600; }
+    .wp-card-grid { display: grid; grid-template-columns: 1fr 1fr; grid-template-rows: repeat(3, 1fr); gap: 6px; min-height: 0; }
     .chapter-list { display: grid; grid-template-columns: 1fr 1fr; grid-template-rows: repeat(7, 1fr); gap: 5px; min-height: 0; }
-    .chapter-item { border: 1px solid var(--line); border-radius: 5px; padding: 4px 7px; font-size: 14px; line-height: 1.25; background: #fff; display: grid; align-content: center; }
+    .chapter-item { border: 1px solid var(--line); border-radius: 5px; padding: 3px 6px; font-size: 18px; line-height: 1.25; background: #fff; display: grid; align-content: center; }
     .chapter-item b { color: var(--blue); }
+    .structure-table { font-size: 15.5px; line-height: 1.25; }
+    .structure-table th, .structure-table td { padding: 4px 6px; }
 
   </style>
 </head>
@@ -2678,7 +2684,7 @@
       contentSlide("structure", "标准结构与适用场景", `
 <div class="structure-stack">
   <p class="lead tight">本标准将形成“范围、分类、决策、责任、评价、验证”的完整结构。</p>
-  <div class="table-wrap"><table class="deck-table compact-table"><colgroup><col style="width:14%"><col style="width:30%"><col style="width:14%"><col style="width:42%"></colgroup><thead><tr><th>章节</th><th>内容</th><th>章节</th><th>内容</th></tr></thead><tbody><tr><td>第1章</td><td>范围</td><td>第8章</td><td>异常事件处置决策参考架构</td></tr><tr><td>第2章</td><td>规范性引用文件</td><td>第9章</td><td>异常事件处置责任矩阵</td></tr><tr><td>第3章</td><td>术语和定义</td><td>第10章</td><td>异常事件处置评价</td></tr><tr><td>第4章</td><td>缩略语</td><td>第11章</td><td>第一响应者交互计划要求</td></tr><tr><td>第5章</td><td>运营模式分类</td><td>第12章</td><td>验证方法</td></tr><tr><td>第6章</td><td>处置总体框架</td><td>附录A</td><td>典型异常事件案例库</td></tr><tr><td>第7章</td><td>异常事件分类</td><td>附录B</td><td>利益相关方使用索引</td></tr></tbody></table></div>
+  <div class="chapter-list"><div class="chapter-item"><b>第1章</b> 范围</div><div class="chapter-item"><b>第2章</b> 规范性引用文件</div><div class="chapter-item"><b>第3章</b> 术语和定义</div><div class="chapter-item"><b>第4章</b> 缩略语</div><div class="chapter-item"><b>第5章</b> 运营模式分类</div><div class="chapter-item"><b>第6章</b> 处置总体框架</div><div class="chapter-item"><b>第7章</b> 异常事件分类</div><div class="chapter-item"><b>第8章</b> 异常事件处置决策参考架构</div><div class="chapter-item"><b>第9章</b> 异常事件处置责任矩阵</div><div class="chapter-item"><b>第10章</b> 异常事件处置评价</div><div class="chapter-item"><b>第11章</b> 第一响应者交互计划要求</div><div class="chapter-item"><b>第12章</b> 验证方法</div><div class="chapter-item"><b>附录A</b> 典型异常事件案例库</div><div class="chapter-item"><b>附录B</b> 利益相关方使用索引</div></div>
   <div class="scenario-note">本标准适用于有明确运营安全责任主体的高度自动驾驶车辆运营场景</div>
   <div class="scenario-row3">
     <div class="scenario-card"><div class="scenario-head"><img class="check-icon" src="./assets/presentation/csae-check.png" alt=""><span>适用</span></div><strong>示范应用运营</strong><p>车辆已进入真实道路、真实服务和真实运营组织下的示范应用。</p></div>
@@ -2825,7 +2831,7 @@
 <div class="wp-faithful">
   <p class="lead tight">6 个工作包，1 名主笔 + 2—3 名联合起草；每人最多主笔 1 个包。</p>
   <div class="wp-cols">
-    <div class="wp-col"><h3>六个工作包</h3><div class="wp-card"><strong>WP1 范围、术语与总体框架</strong><p class="chapters">第 1—4、6 章</p><p>术语统一、范围边界、引用文件、流程图</p></div><div class="wp-card"><strong>WP2 运营模式与异常分类</strong><p class="chapters">第 5、7 章</p><p>4 类/10 种映射、S×U 规则、记录分级</p></div><div class="wp-card"><strong>WP3 决策与责任</strong><p class="chapters">第 8、9 章</p><p>远程协助边界、升级/降级、最小 RACI、SLA</p></div><div class="wp-card"><strong>WP4 KPI 与评价</strong><p class="chapters">第 10 章</p><p>必测/推荐/观察、通过规则、数据字典</p></div><div class="wp-card"><strong>WP5 FRIP</strong><p class="chapters">第 11 章</p><p>一页式救援卡、最小信息集、演练要求</p></div><div class="wp-card"><strong>WP6 验证与案例库</strong><p class="chapters">第 12 章、附录 A/B</p><p>分级通过准则、1＋3 验证包、案例模板</p></div></div>
+    <div class="wp-col"><h3>六个工作包</h3><div class="wp-card-grid"><div class="wp-card"><strong>WP1 范围、术语与总体框架</strong><p class="chapters">第 1—4、6 章</p><p>术语统一、范围边界、引用文件、流程图</p></div><div class="wp-card"><strong>WP2 运营模式与异常分类</strong><p class="chapters">第 5、7 章</p><p>4 类/10 种映射、S×U 规则、记录分级</p></div><div class="wp-card"><strong>WP3 决策与责任</strong><p class="chapters">第 8、9 章</p><p>远程协助边界、升级/降级、最小 RACI、SLA</p></div><div class="wp-card"><strong>WP4 KPI 与评价</strong><p class="chapters">第 10 章</p><p>必测/推荐/观察、通过规则、数据字典</p></div><div class="wp-card"><strong>WP5 FRIP</strong><p class="chapters">第 11 章</p><p>一页式救援卡、最小信息集、演练要求</p></div><div class="wp-card"><strong>WP6 验证与案例库</strong><p class="chapters">第 12 章、附录 A/B</p><p>分级通过准则、1＋3 验证包、案例模板</p></div></div></div>
     <div class="wp-col"><h3>标准章节结构</h3><div class="chapter-list"><div class="chapter-item"><b>第1章</b> 范围</div><div class="chapter-item"><b>第2章</b> 规范性引用文件</div><div class="chapter-item"><b>第3章</b> 术语和定义</div><div class="chapter-item"><b>第4章</b> 缩略语</div><div class="chapter-item"><b>第5章</b> 运营模式分类</div><div class="chapter-item"><b>第6章</b> 处置总体框架</div><div class="chapter-item"><b>第7章</b> 异常事件分类</div><div class="chapter-item"><b>第8章</b> 异常事件处置决策参考架构</div><div class="chapter-item"><b>第9章</b> 异常事件处置责任矩阵</div><div class="chapter-item"><b>第10章</b> 异常事件处置评价</div><div class="chapter-item"><b>第11章</b> 第一响应者交互计划要求</div><div class="chapter-item"><b>第12章</b> 验证方法</div><div class="chapter-item"><b>附录A</b> 典型异常事件案例库</div><div class="chapter-item"><b>附录B</b> 利益相关方使用索引</div></div></div>
   </div>
 </div>
