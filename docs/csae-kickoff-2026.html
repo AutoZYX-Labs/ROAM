@@ -2333,15 +2333,15 @@
     .body-stack { height: 100%; min-height: 0; display: grid; grid-template-rows: auto 1fr; gap: 12px; }
     .body-stack.three { grid-template-rows: auto 1fr auto; }
     .body-stack.equal { grid-template-rows: 1fr auto; }
-    .lead.tight { font-size: 18px; line-height: 1.5; }
-    .deck-table { width: 100%; border-collapse: collapse; border: 1px solid var(--line); background: #fff; font-size: 13px; line-height: 1.35; table-layout: fixed; }
+    .lead.tight { font-size: 20px; line-height: 1.5; }
+    .deck-table { width: 100%; border-collapse: collapse; border: 1px solid var(--line); background: #fff; font-size: 14px; line-height: 1.35; table-layout: fixed; }
     .deck-table th, .deck-table td { border: 1px solid #d9e1ea; padding: 8px 10px; text-align: left; vertical-align: top; }
     .deck-table th { background: var(--blue-soft); color: var(--blue); font-weight: 600; }
     .deck-table tr:nth-child(even) td { background: #fbfdff; }
     .deck-table .red { color: var(--red); }
-    .compact-table { font-size: 12px; line-height: 1.3; }
+    .compact-table { font-size: 13.5px; line-height: 1.3; }
     .compact-table th, .compact-table td { padding: 6px 8px; }
-    .dense-table { font-size: 11.8px; line-height: 1.28; }
+    .dense-table { font-size: 12px; line-height: 1.28; }
     .dense-table th, .dense-table td { padding: 5px 6px; }
     .table-wrap { height: 100%; min-height: 0; border: 1px solid var(--line); border-radius: 8px; overflow: hidden; background: #fff; }
     .table-wrap .deck-table { height: 100%; border: 0; }
@@ -2408,10 +2408,10 @@
     .timeline-step.red { border-top-color: var(--red); }
     .timeline-step span { color: var(--red); font-size: 13px; font-weight: 600; }
     .timeline-step strong { color: var(--blue); font-size: 19px; font-weight: 500; line-height: 1.2; }
-    .timeline-step p { margin: 0; font-size: 12.5px; line-height: 1.42; }
-    .work-table { font-size: 13px; line-height: 1.32; }
-    .work-table th, .work-table td { padding: 7px 9px; }
-    .action-table { font-size: 11.8px; line-height: 1.28; }
+    .timeline-step p { margin: 0; font-size: 14px; line-height: 1.42; }
+    .work-table { font-size: 12.5px; line-height: 1.28; }
+    .work-table th, .work-table td { padding: 4px 6px; }
+    .action-table { font-size: 13px; line-height: 1.28; }
     .action-table th, .action-table td { padding: 5px 7px; }
     .note-slide { height: 100%; min-height: 0; border: 1px solid var(--line); border-radius: 8px; background: #fff; display: grid; place-items: center; text-align: center; }
     .note-slide strong { color: var(--blue); font-size: 42px; font-weight: 400; }
@@ -2429,7 +2429,7 @@
       z-index: 3;
       pointer-events: none;
     }
-    .background-layout { display: grid; grid-template-columns: 44% 56%; gap: 16px; height: 100%; min-height: 0; }
+    .background-layout { display: grid; grid-template-columns: 30% 70%; gap: 16px; height: 100%; min-height: 0; }
     .background-visuals { display: grid; grid-template-rows: auto minmax(0, 1fr) minmax(0, 1fr); gap: 10px; min-height: 0; }
     .visual-label { background: var(--red); color: #fff; padding: 7px 12px; border-radius: 6px; font-size: 14px; font-weight: 600; }
     .visual-figure { margin: 0; border: 1px solid var(--line); border-radius: 8px; overflow: hidden; background: #fff; display: grid; grid-template-rows: minmax(0, 1fr) auto; min-height: 0; }
@@ -2438,20 +2438,20 @@
     .background-content { display: grid; grid-template-rows: auto auto 1fr; gap: 10px; min-height: 0; }
     .layer-grid3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
     .layer-grid3 .bg-card { padding: 10px; }
-    .layer-grid3 .bg-card strong { font-size: 15px; }
-    .layer-grid3 .bg-card p { font-size: 11.5px; }
+    .layer-grid3 .bg-card strong { font-size: 18px; }
+    .layer-grid3 .bg-card p { font-size: 14px; }
     .necessity-grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
     .necessity-card { border: 1px solid var(--line); border-top: 3px solid var(--red); border-radius: 6px; padding: 10px 12px; background: #fff; }
-    .necessity-card strong { color: var(--red); font-size: 13px; }
-    .necessity-card p { margin: 5px 0 0; font-size: 11.5px; line-height: 1.38; }
+    .necessity-card strong { color: var(--red); font-size: 15px; }
+    .necessity-card p { margin: 5px 0 0; font-size: 13.5px; line-height: 1.38; }
     .scenario-head { display: flex; align-items: center; gap: 6px; }
     .check-icon { width: 18px; height: 18px; object-fit: contain; }
     .mode-layout { display: grid; grid-template-columns: 46% 54%; grid-template-rows: 1fr; align-items: stretch; gap: 16px; height: 100%; min-height: 0; }
     .mode-cards-left { display: grid; grid-template-rows: 1fr auto; gap: 8px; min-height: 0; }
     .mode-grid2 { display: grid; grid-template-columns: 1fr 1fr; grid-template-rows: 1fr 1fr; gap: 10px; min-height: 0; }
     .mode-grid2 .mode-card { padding: 12px; }
-    .mode-grid2 .mode-card strong { font-size: 20px; }
-    .mode-grid2 .mode-card p { font-size: 12px; }
+    .mode-grid2 .mode-card strong { font-size: 22px; }
+    .mode-grid2 .mode-card p { font-size: 14px; }
     .mode-visual { margin: 0; height: 100%; align-self: stretch; border: 1px solid var(--line); border-radius: 8px; overflow: hidden; background: #fff; display: grid; grid-template-columns: 1fr; grid-template-rows: minmax(0, 1fr) auto; min-height: 0; }
     .mode-visual img { width: 100%; height: 100%; min-height: 0; object-fit: contain; display: block; background: #fff; }
     .mode-visual figcaption { padding: 5px 10px; font-size: 11px; color: var(--muted); border-top: 1px solid #edf2f7; }
@@ -2480,8 +2480,44 @@
     .basis-photo figcaption, .basis-draft figcaption { padding: 5px 10px; font-size: 11px; color: var(--muted); border-top: 1px solid #edf2f7; }
     .basis-cards { display: grid; grid-template-rows: 1fr 1fr 1fr; gap: 8px; min-height: 0; }
     .basis-cards .proof-card { min-height: 0; padding: 10px 12px; }
-    .basis-cards .proof-card strong { font-size: 17px; }
-    .basis-cards .proof-card p { font-size: 12px; }
+    .basis-cards .proof-card strong { font-size: 19px; }
+    .basis-cards .proof-card p { font-size: 14px; }
+    .stacked-tables { display: grid; grid-template-rows: 1.1fr .9fr; gap: 10px; height: 100%; min-height: 0; }
+    .stacked-tables .table-wrap { min-height: 0; }
+    .reg-stack { display: grid; grid-template-rows: auto auto 1fr auto; gap: 8px; height: 100%; min-height: 0; }
+    .structure-stack { display: grid; grid-template-rows: auto 1.15fr auto .85fr; gap: 8px; height: 100%; min-height: 0; }
+    .scenario-row3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
+    .layer-row4 { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; }
+    .layer-row4 .layer-item { padding: 10px; }
+    .layer-row4 .layer-item strong { font-size: 15px; }
+    .layer-row4 .layer-item p { font-size: 13px; }
+    .flow-mini { height: 230px; min-height: 0; }
+    .flow-mini svg { width: 100%; height: 100%; display: block; }
+    .flow-mini .fm-box { fill: #fff; stroke: #111; stroke-width: 1.2; }
+    .flow-mini .fm-text { fill: #111; font-family: var(--sans); font-size: 11px; }
+    .flow-mini .fm-small { fill: #5f6b7a; font-family: var(--sans); font-size: 9.5px; }
+    .flow-mini .fm-arrow { stroke: #111; stroke-width: 1.3; fill: none; }
+    .roam-faithful { display: grid; grid-template-rows: auto 1fr; gap: 10px; height: 100%; min-height: 0; }
+    .roam-banner { border-left: 5px solid var(--blue); background: var(--blue-soft); padding: 12px 16px; border-radius: 6px; }
+    .roam-banner-title { color: var(--blue); font-size: 20px; font-weight: 500; line-height: 1.25; }
+    .roam-banner-sub { margin-top: 5px; font-size: 14px; color: #111; line-height: 1.4; }
+    .roam-banner-tags { margin-top: 7px; color: var(--red); font-size: 14px; font-weight: 600; }
+    .roam-image { margin: 0; border: 1px solid var(--line); border-radius: 8px; overflow: hidden; background: #fff; display: grid; grid-template-rows: minmax(0, 1fr) auto; min-height: 0; }
+    .roam-image img { width: 100%; height: 100%; min-height: 0; object-fit: contain; display: block; background: #fff; }
+    .roam-image figcaption { padding: 5px 10px; font-size: 12px; color: var(--muted); border-top: 1px solid #edf2f7; }
+    .basis-faithful { display: grid; grid-template-columns: 42% 58%; gap: 12px; height: 100%; min-height: 0; }
+    .basis-left { display: grid; grid-template-rows: auto 1fr; gap: 8px; min-height: 0; }
+    .basis-two { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+    .basis-two .proof-card { padding: 10px 12px; }
+    .basis-two .proof-card strong { font-size: 18px; }
+    .basis-two .proof-card p { font-size: 13px; }
+    .basis-right { display: grid; grid-template-rows: minmax(0, 1fr) auto; gap: 8px; min-height: 0; }
+    .basis-right .proof-card { padding: 10px 12px; }
+    .basis-right .proof-card strong { font-size: 18px; }
+    .basis-right .proof-card p { font-size: 13px; }
+    .wp-stack { display: grid; grid-template-rows: 1fr auto 1fr; gap: 4px; height: 100%; min-height: 0; }
+    .wp-stack .table-wrap { min-height: 0; }
+    .wp-arrow { text-align: center; color: var(--red); font-size: 12px; font-weight: 600; letter-spacing: .02em; }
 
   </style>
 </head>
@@ -2599,40 +2635,35 @@
       contentSlide("standards", "与现有标准的关系", `
 <div class="body-stack">
   <p class="lead tight">现有标准覆盖车辆和数据，但缺少运营异常处置闭环。本标准补上运营阶段“发生异常之后怎么办”的处置要求。</p>
-  <div class="two-table">
-    <div class="table-wrap"><table class="deck-table compact-table"><colgroup><col style="width:50%"><col style="width:50%"></colgroup><thead><tr><th>已有标准主要覆盖</th><th>本标准补充</th></tr></thead><tbody><tr><td>驾驶自动化分级</td><td>运营模式与主体边界</td></tr><tr><td>车辆和ADS技术要求</td><td>异常事件处置决策</td></tr><tr><td>自动驾驶数据记录</td><td>处置记录和复盘证据链</td></tr><tr><td>运行安全测试</td><td>运营阶段验证和持续改进</td></tr><tr><td>监管平台建设和数据处理</td><td>运营主体处置闭环</td></tr></tbody></table></div><div class="table-wrap"><table class="deck-table compact-table"><colgroup><col style="width:34%"><col style="width:30%"><col style="width:36%"></colgroup><thead><tr><th>现有标准</th><th>主要作用</th><th>与本标准关系</th></tr></thead><tbody><tr><td>GB/T 40429-2021</td><td>汽车驾驶自动化分级</td><td>提供等级基础</td></tr><tr><td>GB/T 44373-2024</td><td>智能网联汽车术语和定义</td><td>提供术语基础</td></tr><tr><td>GB/T 43267-2023</td><td>道路车辆预期功能安全</td><td>提供风险识别和持续改进参考</td></tr><tr><td>GB/T 44721-2024</td><td>自动驾驶系统通用技术要求</td><td>关注车辆和ADS技术要求</td></tr><tr><td>GB 44497-2024</td><td>自动驾驶数据记录系统</td><td>关注事件数据记录</td></tr><tr><td>ISO 22737</td><td>低速自动驾驶系统</td><td>提供国际参考</td></tr></tbody></table></div>
+  <div class="stacked-tables">
+    <div class="table-wrap"><table class="deck-table compact-table"><colgroup><col style="width:34%"><col style="width:30%"><col style="width:36%"></colgroup><thead><tr><th>现有标准</th><th>主要作用</th><th>与本标准关系</th></tr></thead><tbody><tr><td>GB/T 40429-2021</td><td>汽车驾驶自动化分级</td><td>提供等级基础</td></tr><tr><td>GB/T 44373-2024</td><td>智能网联汽车术语和定义</td><td>提供术语基础</td></tr><tr><td>GB/T 43267-2023</td><td>道路车辆预期功能安全</td><td>提供风险识别和持续改进参考</td></tr><tr><td>GB/T 44721-2024</td><td>自动驾驶系统通用技术要求</td><td>关注车辆和ADS技术要求</td></tr><tr><td>GB 44497-2024</td><td>自动驾驶数据记录系统</td><td>关注事件数据记录</td></tr><tr><td>ISO 22737</td><td>低速自动驾驶系统</td><td>提供国际参考</td></tr></tbody></table></div>
+    <div class="table-wrap"><table class="deck-table compact-table"><colgroup><col style="width:50%"><col style="width:50%"></colgroup><thead><tr><th>已有标准主要覆盖</th><th>本标准补充</th></tr></thead><tbody><tr><td>驾驶自动化分级</td><td>运营模式与主体边界</td></tr><tr><td>车辆和ADS技术要求</td><td>异常事件处置决策</td></tr><tr><td>自动驾驶数据记录</td><td>处置记录和复盘证据链</td></tr><tr><td>运行安全测试</td><td>运营阶段验证和持续改进</td></tr><tr><td>监管平台建设和数据处理</td><td>运营主体处置闭环</td></tr></tbody></table></div>
   </div>
 </div>
 `, "说明现有标准覆盖车辆、数据、测试和监管平台，本标准补运营处置闭环。"),
       contentSlide("regulatory", "与监管平台国标的定位差异", `
-<div class="body-stack three">
+<div class="reg-stack">
   <p class="lead tight">已立项国家标准《智能网联汽车 运行安全监管平台通用技术要求》与本标准定位不同：上述国标管“监管平台”，本CSAE团标管“运营处置闭环”。</p>
-  <div class="layer-board">
-    <div class="table-wrap"><table class="deck-table compact-table"><colgroup><col style="width:18%"><col style="width:40%"><col style="width:42%"></colgroup><thead><tr><th>对比维度</th><th>监管平台国标</th><th>本CSAE标准</th></tr></thead><tbody><tr><td>标准定位</td><td>监管平台建设与数据处理</td><td>运营异常事件处置</td></tr><tr><td>主要对象</td><td>部、省、市监管平台及对接平台</td><td>运营主体、ROC、现场处置和协同主体</td></tr><tr><td>技术内容</td><td>部署、接口、数据、功能、性能、安全</td><td>识别、分级、处置、恢复、复盘、验证</td></tr><tr><td>边界</td><td>支撑监管平台建设和运行</td><td>不规定平台架构、协议、字段、频率</td></tr></tbody></table></div>
-    <div class="layer-list">
-      <div class="layer-item"><strong>车辆层：车辆和ADS技术要求</strong><p>本标准不替代型式认证、系统性能试验和车辆准入要求。</p></div>
-      <div class="layer-item"><strong>数据层：数据记录和上报</strong><p>本标准不规定通信协议、数据格式、加密机制和上报频率。</p></div>
-      <div class="layer-item"><strong>监管层：监管平台和现场执法</strong><p>事故责任认定、现场执法和行政监管仍按相应规则执行。</p></div>
-      <div class="layer-item red"><strong>运营层：异常事件处置闭环</strong><p>本标准重点规范运营过程中异常事件的识别、分级、处置、恢复和复盘。</p></div>
-    </div>
+  <div class="table-wrap"><table class="deck-table compact-table"><colgroup><col style="width:18%"><col style="width:40%"><col style="width:42%"></colgroup><thead><tr><th>对比维度</th><th>监管平台国标</th><th>本CSAE标准</th></tr></thead><tbody><tr><td>标准定位</td><td>监管平台建设与数据处理</td><td>运营异常事件处置</td></tr><tr><td>主要对象</td><td>部、省、市监管平台及对接平台</td><td>运营主体、ROC、现场处置和协同主体</td></tr><tr><td>技术内容</td><td>部署、接口、数据、功能、性能、安全</td><td>识别、分级、处置、恢复、复盘、验证</td></tr><tr><td>边界</td><td>支撑监管平台建设和运行</td><td>不规定平台架构、协议、字段、频率</td></tr></tbody></table></div>
+  <div class="layer-row4">
+    <div class="layer-item"><strong>车辆层：车辆和ADS技术要求</strong><p>本标准不替代型式认证、系统性能试验和车辆准入要求。</p></div>
+    <div class="layer-item"><strong>数据层：数据记录和上报</strong><p>本标准不规定通信协议、数据格式、加密机制和上报频率。</p></div>
+    <div class="layer-item"><strong>监管层：监管平台和现场执法</strong><p>事故责任认定、现场执法和行政监管仍按相应规则执行。</p></div>
+    <div class="layer-item red"><strong>运营层：异常事件处置闭环</strong><p>本标准重点规范运营过程中异常事件的识别、分级、处置、恢复和复盘。</p></div>
   </div>
   <p class="note-line">两者互补，不构成重复。本标准不替代监管、执法、认证和数据上报要求。</p>
 </div>
 `, "说明本标准与已立项监管平台国标互补，不重复平台架构、协议和字段。"),
       agendaSlide("agenda-main", 1, '目录', "进入标准主要内容与创新点。"),
       contentSlide("structure", "标准结构与适用场景", `
-<div class="body-stack">
+<div class="structure-stack">
   <p class="lead tight">本标准将形成“范围、分类、决策、责任、评价、验证”的完整结构。</p>
-  <div class="structure-grid">
-    <div class="table-wrap"><table class="deck-table compact-table"><colgroup><col style="width:14%"><col style="width:30%"><col style="width:14%"><col style="width:42%"></colgroup><thead><tr><th>章节</th><th>内容</th><th>章节</th><th>内容</th></tr></thead><tbody><tr><td>第1章</td><td>范围</td><td>第8章</td><td>异常事件处置决策参考架构</td></tr><tr><td>第2章</td><td>规范性引用文件</td><td>第9章</td><td>异常事件处置责任矩阵</td></tr><tr><td>第3章</td><td>术语和定义</td><td>第10章</td><td>异常事件处置评价</td></tr><tr><td>第4章</td><td>缩略语</td><td>第11章</td><td>第一响应者交互计划要求</td></tr><tr><td>第5章</td><td>运营模式分类</td><td>第12章</td><td>验证方法</td></tr><tr><td>第6章</td><td>处置总体框架</td><td>附录A</td><td>典型异常事件案例库</td></tr><tr><td>第7章</td><td>异常事件分类</td><td>附录B</td><td>利益相关方使用索引</td></tr></tbody></table></div>
-    <div class="scenario-stack">
-      <div class="scenario-note">本标准适用于有明确运营安全责任主体的高度自动驾驶车辆运营场景</div>
-      <div class="scenario-list">
-        <div class="scenario-card"><div class="scenario-head"><img class="check-icon" src="./assets/presentation/csae-check.png" alt=""><span>适用</span></div><strong>示范应用运营</strong><p>车辆已进入真实道路、真实服务和真实运营组织下的示范应用。</p></div>
-        <div class="scenario-card"><div class="scenario-head"><img class="check-icon" src="./assets/presentation/csae-check.png" alt=""><span>适用</span></div><strong>准商业运营</strong><p>已有明确运营主体、服务对象、处置人员和记录机制。</p></div>
-        <div class="scenario-card"><div class="scenario-head"><img class="check-icon" src="./assets/presentation/csae-check.png" alt=""><span>适用</span></div><strong>商业化运营</strong><p>用于规范持续运营中的异常事件处置和复盘改进。</p></div>
-      </div>
-    </div>
+  <div class="table-wrap"><table class="deck-table compact-table"><colgroup><col style="width:14%"><col style="width:30%"><col style="width:14%"><col style="width:42%"></colgroup><thead><tr><th>章节</th><th>内容</th><th>章节</th><th>内容</th></tr></thead><tbody><tr><td>第1章</td><td>范围</td><td>第8章</td><td>异常事件处置决策参考架构</td></tr><tr><td>第2章</td><td>规范性引用文件</td><td>第9章</td><td>异常事件处置责任矩阵</td></tr><tr><td>第3章</td><td>术语和定义</td><td>第10章</td><td>异常事件处置评价</td></tr><tr><td>第4章</td><td>缩略语</td><td>第11章</td><td>第一响应者交互计划要求</td></tr><tr><td>第5章</td><td>运营模式分类</td><td>第12章</td><td>验证方法</td></tr><tr><td>第6章</td><td>处置总体框架</td><td>附录A</td><td>典型异常事件案例库</td></tr><tr><td>第7章</td><td>异常事件分类</td><td>附录B</td><td>利益相关方使用索引</td></tr></tbody></table></div>
+  <div class="scenario-note">本标准适用于有明确运营安全责任主体的高度自动驾驶车辆运营场景</div>
+  <div class="scenario-row3">
+    <div class="scenario-card"><div class="scenario-head"><img class="check-icon" src="./assets/presentation/csae-check.png" alt=""><span>适用</span></div><strong>示范应用运营</strong><p>车辆已进入真实道路、真实服务和真实运营组织下的示范应用。</p></div>
+    <div class="scenario-card"><div class="scenario-head"><img class="check-icon" src="./assets/presentation/csae-check.png" alt=""><span>适用</span></div><strong>准商业运营</strong><p>已有明确运营主体、服务对象、处置人员和记录机制。</p></div>
+    <div class="scenario-card"><div class="scenario-head"><img class="check-icon" src="./assets/presentation/csae-check.png" alt=""><span>适用</span></div><strong>商业化运营</strong><p>用于规范持续运营中的异常事件处置和复盘改进。</p></div>
   </div>
 </div>
 `, "展示 12 章正文和两个附录，以及示范应用、准商业运营、商业化运营三类适用场景。"),
@@ -2672,7 +2703,46 @@
       contentSlide("flow", "异常事件处置流程：从触发识别到复盘关闭", `
 <div class="flow-layout">
   <div class="flow-left">
-    <p class="lead tight">异常处置流程从“触发识别”延伸到“复盘关闭”。</p>
+    <div class="flow-mini">
+      <svg viewBox="0 0 520 160" role="img" aria-label="异常事件处置流程">
+        <defs>
+          <marker id="fm-arrowhead" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+            <path d="M 0 0 L 10 5 L 0 10 z" fill="#111"></path>
+          </marker>
+        </defs>
+        <rect class="fm-box" x="0" y="0" width="116" height="58" rx="3"></rect>
+        <text class="fm-text" x="58" y="24" text-anchor="middle">事件触发</text>
+        <text class="fm-small" x="58" y="42" text-anchor="middle">初始记录</text>
+        <line class="fm-arrow" x1="116" y1="29" x2="129" y2="29" marker-end="url(#fm-arrowhead)"></line>
+        <rect class="fm-box" x="132" y="0" width="116" height="58" rx="3"></rect>
+        <text class="fm-text" x="190" y="24" text-anchor="middle">异常判定</text>
+        <text class="fm-small" x="190" y="42" text-anchor="middle">分类分级</text>
+        <line class="fm-arrow" x1="248" y1="29" x2="261" y2="29" marker-end="url(#fm-arrowhead)"></line>
+        <rect class="fm-box" x="264" y="0" width="116" height="58" rx="3"></rect>
+        <text class="fm-text" x="322" y="24" text-anchor="middle">处置层级</text>
+        <text class="fm-small" x="322" y="42" text-anchor="middle">选择</text>
+        <line class="fm-arrow" x1="380" y1="29" x2="393" y2="29" marker-end="url(#fm-arrowhead)"></line>
+        <rect class="fm-box" x="396" y="0" width="116" height="58" rx="3"></rect>
+        <text class="fm-text" x="454" y="24" text-anchor="middle">交通安全突发</text>
+        <text class="fm-small" x="454" y="42" text-anchor="middle">事件条件判断</text>
+        <line class="fm-arrow" x1="454" y1="58" x2="454" y2="92" marker-end="url(#fm-arrowhead)"></line>
+        <rect class="fm-box" x="396" y="96" width="116" height="58" rx="3"></rect>
+        <text class="fm-text" x="454" y="120" text-anchor="middle">L1/L2/L3</text>
+        <text class="fm-small" x="454" y="138" text-anchor="middle">处置执行</text>
+        <line class="fm-arrow" x1="396" y1="125" x2="383" y2="125" marker-end="url(#fm-arrowhead)"></line>
+        <rect class="fm-box" x="264" y="96" width="116" height="58" rx="3"></rect>
+        <text class="fm-text" x="322" y="120" text-anchor="middle">外部协同</text>
+        <text class="fm-small" x="322" y="138" text-anchor="middle">FRIP启动</text>
+        <line class="fm-arrow" x1="264" y1="125" x2="251" y2="125" marker-end="url(#fm-arrowhead)"></line>
+        <rect class="fm-box" x="132" y="96" width="116" height="58" rx="3"></rect>
+        <text class="fm-text" x="190" y="120" text-anchor="middle">恢复确认</text>
+        <text class="fm-small" x="190" y="138" text-anchor="middle">服务恢复</text>
+        <line class="fm-arrow" x1="132" y1="125" x2="119" y2="125" marker-end="url(#fm-arrowhead)"></line>
+        <rect class="fm-box" x="0" y="96" width="116" height="58" rx="3"></rect>
+        <text class="fm-text" x="58" y="120" text-anchor="middle">复盘整改</text>
+        <text class="fm-small" x="58" y="138" text-anchor="middle">归档关闭</text>
+      </svg>
+    </div>
     <table class="deck-table compact-table"><colgroup><col style="width:24%"><col style="width:76%"></colgroup><thead><tr><th>关键分支</th><th>处置原则</th></tr></thead><tbody><tr><td>风险未受控</td><td>暂停运营或区域管理，并回到处置层级判断</td></tr><tr><td>触发外部协同</td><td>启动FRIP，与第一响应者或地方平台协同</td></tr><tr><td>恢复条件满足</td><td>确认车辆、乘客、区域和运营服务状态后恢复</td></tr></tbody></table>
     <p class="footnote">图中括号为对应章节。</p>
   </div>
@@ -2698,41 +2768,35 @@
 `, "按使用主体给出首先阅读、事件处置重点参考和重点关注章节。"),
       agendaSlide("agenda-roadmap", 3, '目录', "进入后续推进计划。"),
       contentSlide("roam", "前期研究成果：ROAM 开源框架", `
-<div class="roam-layout">
-  <div class="roam-hero-strip">
-    <strong>ROAM</strong>
-    <div>
-      <h3>L4 自动驾驶远程运营与异常管理开源框架</h3>
-      <p>面向 L4 运营的开源事件数据库 ROAM（Remote Operations &amp; Anomaly Management）</p>
-    </div>
+<div class="roam-faithful">
+  <div class="roam-banner">
+    <div class="roam-banner-title">L4 自动驾驶远程运营与异常管理开源框架</div>
+    <div class="roam-banner-sub">面向 L4 运营的开源事件数据库 ROAM（Remote Operations &amp; Anomaly Management）</div>
+    <div class="roam-banner-tags">场景分类体系 · 10 种运营模式　|　参考架构 · 评价基准 · 关键技术</div>
   </div>
-  <figure class="roam-dashboard">
+  <figure class="roam-image">
     <img src="./assets/presentation/csae-kickoff-roam-explorer.webp" alt="ROAM Explorer 事件库看板">
     <figcaption>ROAM Explorer：584 条结构化事件，可按事件、运营主体、异常分类和时间筛选。</figcaption>
   </figure>
-  <div class="roam-pillar-row">
-    <div class="roam-pillar"><strong>场景分类体系</strong><p>10 种运营模式</p></div>
-    <div class="roam-pillar"><strong>参考架构</strong><p>异常识别、分级、处置与恢复</p></div>
-    <div class="roam-pillar"><strong>评价基准</strong><p>KPI 与评价基准</p></div>
-    <div class="roam-pillar"><strong>关键技术</strong><p>远程运营与异常管理</p></div>
-  </div>
 </div>
 `, "介绍 ROAM 的定位、事件数据库、场景分类、参考架构、评价基准和关键技术。"),
       contentSlide("basis", "项目已有基础", `
-<div class="basis-layout">
-  <div class="basis-visuals">
-    <figure class="basis-photo">
-      <img src="./assets/presentation/csae-kickoff-first-meeting.jpg" alt="标准起草组第一次会议线上会议截图">
-      <figcaption>标准起草组第一次会议（2026-06-17）</figcaption>
-    </figure>
+<div class="basis-faithful">
+  <div class="basis-left">
+    <div class="basis-two">
+      <div class="proof-card"><div class="tagline">01</div><strong>标准草案基础</strong><p>已形成12章正文及2个附录（典型异常事件案例库和利益相关方使用索引）。</p></div>
+      <div class="proof-card"><div class="tagline">02</div><strong>参与单位基础</strong><p>54家参与单位，覆盖ADS供应商、车企、测试机构、高校和运营主体等类型。</p></div>
+    </div>
     <figure class="basis-draft">
       <img src="./assets/presentation/csae-kickoff-draft-cover.webp" alt="标准初稿封面">
       <figcaption>标准初稿 v0.97</figcaption>
     </figure>
   </div>
-  <div class="basis-cards">
-    <div class="proof-card"><div class="tagline">01</div><strong>标准草案基础</strong><p>已形成12章正文及2个附录（典型异常事件案例库和利益相关方使用索引）。</p></div>
-    <div class="proof-card"><div class="tagline">02</div><strong>参与单位基础</strong><p>54家参与单位，覆盖ADS供应商、车企、测试机构、高校和运营主体等类型。</p></div>
+  <div class="basis-right">
+    <figure class="basis-photo">
+      <img src="./assets/presentation/csae-kickoff-first-meeting.jpg" alt="标准起草组第一次会议线上会议截图">
+      <figcaption>标准起草组第一次会议（2026-06-17）</figcaption>
+    </figure>
     <div class="proof-card red"><div class="tagline">03</div><strong>第一次起草组会议</strong><p>已围绕适用范围、异常分类、责任矩阵、监管平台协同、FRIP和验证方法等内容收集意见，并已反映到标准草案中。</p></div>
   </div>
 </div>
@@ -2740,7 +2804,11 @@
       contentSlide("work-packages", "六个工作包与起草分工", `
 <div class="body-stack">
   <p class="lead tight">6 个工作包，1 名主笔 + 2—3 名联合起草；每人最多主笔 1 个包。</p>
-  <div class="table-wrap"><table class="deck-table work-table"><colgroup><col style="width:25%"><col style="width:18%"><col style="width:42%"><col style="width:15%"></colgroup><thead><tr><th>工作包</th><th>覆盖章节</th><th>主要优化任务</th><th>牵头+联合牵头</th></tr></thead><tbody><tr><td>WP1 范围、术语与总体框架</td><td>第 1—4、6 章</td><td>术语统一、范围边界、引用文件、流程图</td><td></td></tr><tr><td>WP2 运营模式与异常分类</td><td>第 5、7 章</td><td>4 类/10 种映射、S×U 规则、记录分级</td><td></td></tr><tr><td>WP3 决策与责任</td><td>第 8、9 章</td><td>远程协助边界、升级/降级、最小 RACI、SLA</td><td></td></tr><tr><td>WP4 KPI 与评价</td><td>第 10 章</td><td>必测/推荐/观察、通过规则、数据字典</td><td></td></tr><tr><td>WP5 FRIP</td><td>第 11 章</td><td>一页式救援卡、最小信息集、演练要求</td><td></td></tr><tr><td>WP6 验证与案例库</td><td>第 12 章、附录 A/B</td><td>分级通过准则、1＋3 验证包、案例模板</td><td></td></tr></tbody></table></div>
+  <div class="wp-stack">
+    <div class="table-wrap"><table class="deck-table work-table"><colgroup><col style="width:25%"><col style="width:18%"><col style="width:42%"><col style="width:15%"></colgroup><thead><tr><th>工作包</th><th>覆盖章节</th><th>主要优化任务</th><th>牵头+联合牵头</th></tr></thead><tbody><tr><td>WP1 范围、术语与总体框架</td><td>第 1—4、6 章</td><td>术语统一、范围边界、引用文件、流程图</td><td></td></tr><tr><td>WP2 运营模式与异常分类</td><td>第 5、7 章</td><td>4 类/10 种映射、S×U 规则、记录分级</td><td></td></tr><tr><td>WP3 决策与责任</td><td>第 8、9 章</td><td>远程协助边界、升级/降级、最小 RACI、SLA</td><td></td></tr><tr><td>WP4 KPI 与评价</td><td>第 10 章</td><td>必测/推荐/观察、通过规则、数据字典</td><td></td></tr><tr><td>WP5 FRIP</td><td>第 11 章</td><td>一页式救援卡、最小信息集、演练要求</td><td></td></tr><tr><td>WP6 验证与案例库</td><td>第 12 章、附录 A/B</td><td>分级通过准则、1＋3 验证包、案例模板</td><td></td></tr></tbody></table></div>
+    <div class="wp-arrow">↑</div>
+    <div class="table-wrap"><table class="deck-table work-table"><colgroup><col style="width:14%"><col style="width:30%"><col style="width:14%"><col style="width:42%"></colgroup><thead><tr><th>章节</th><th>内容</th><th>章节</th><th>内容</th></tr></thead><tbody><tr><td>第1章</td><td>范围</td><td>第8章</td><td>异常事件处置决策参考架构</td></tr><tr><td>第2章</td><td>规范性引用文件</td><td>第9章</td><td>异常事件处置责任矩阵</td></tr><tr><td>第3章</td><td>术语和定义</td><td>第10章</td><td>异常事件处置评价</td></tr><tr><td>第4章</td><td>缩略语</td><td>第11章</td><td>第一响应者交互计划要求</td></tr><tr><td>第5章</td><td>运营模式分类</td><td>第12章</td><td>验证方法</td></tr><tr><td>第6章</td><td>处置总体框架</td><td>附录A</td><td>典型异常事件案例库</td></tr><tr><td>第7章</td><td>异常事件分类</td><td>附录B</td><td>利益相关方使用索引</td></tr></tbody></table></div>
+  </div>
 </div>
 `, "按六个工作包组织起草，认领单位现场填写。"),
       contentSlide("timeline", "后续推进时间表", `
